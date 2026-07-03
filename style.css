@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Georgia, serif;
+background:white;
+
+}
+
+header{
+height:80px;
+background:#cf6d91;
+display:grid;
+grid-template-columns:100px 1fr 60px 60px 60px;
+align-items:center;
+padding:0 40px;
+color:white;
+font-size:30px;
+}
+
+
+.logo{
+text-decoration: none;
+color: white;
+display: flex;
+align-items: center;
+}
+
+.logo img{
+width: 70px;
+}
+
+.busca{
+height:45px;
+background:#f8dce5;
+border:none;
+}
+
+.icone{
+width:32px;
+height:32px;
+object-fit:contain;
+justify-self:center;
+align-self:center;
+}
+
+.anuncio{
+width:80%;
+margin:50px auto;
+display:grid;
+grid-template-columns:2fr 1fr;
+height:190px;
+background:#df92aa;
+color:white;
+font-size:30px;
+text-align:center;
+align-items:center;
+}
+
+.lado{
+height:100%;
+display:grid;
+grid-template-rows:1fr 1fr;
+}
+
+.lado div{
+border:2px solid white;
+}
+
+.produtos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:70px;
+padding:40px 100px;
+}
+
+.produtos img{
+width: 150px;
+}
+
+footer{
+position:fixed;
+bottom:0;
+width:100%;
+height:65px;
+background:#cf6d91;
+color:white;
+display:grid;
+grid-template-columns:1fr 1fr 80px;
+align-items:center;
+font-size:25px;
+padding:0 40px;
+}
+
+.produto{
+display:grid;
+grid-template-columns:40% 60%;
+padding:80px;
+}
+
+.imagemProduto{
+display:grid;
+justify-items:center;
+gap:20px;
+}
+
+.avaliacao{
+display: flex;
+align-items: center;
+gap: 5px;
+margin: 15px 0;
+}
+
+.nota{
+font-size: 24px;
+}
+
+.estrela{
+ width: 22px;
+height: 22px;
+}
+
+.preco{
+font-size: 42px;
+font-weight: normal;
+margin-bottom: 30px;
+}
+
+.imagemProduto img{
+width:150px;
+}
+
+button{
+border:none;
+background:#e9bfd0;
+padding:20px 80px;
+border-radius:40px;
+font-size:18px;
+}
+
+.descricao{
+font-size:20px;
+}
+
+.descricao li{
+margin:25px;
+}
+
+.login{
+background:#df92aa;
+width:460px;
+height:650px;
+margin:50px auto;
+display:grid;
+align-content:start;
+gap:40px;
+padding:40px;
+text-align:center;
+
+}
+
+.login input{
+height:45px;
+font-size:20px;
+}
+
+.btnEntrar{
+display: inline-block;
+text-decoration: none;
+background: #cf6d91;
+color: white;
+padding: 15px 50px;
+text-align: center;
+font-size: 18px;
+}
